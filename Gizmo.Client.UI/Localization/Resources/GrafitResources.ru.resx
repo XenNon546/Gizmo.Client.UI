@@ -814,12 +814,6 @@
   <data name="SHELL_SEARCH_BEST" xml:space="preserve">
     <value>лучшее совпадение</value>
   </data>
-  <data name="SHELL_SEARCH_START_TITLE" xml:space="preserve">
-    <value>Начните вводить название</value>
-  </data>
-  <data name="SHELL_SEARCH_START_TEXT" xml:space="preserve">
-    <value>Игры, приложения и товары клуба</value>
-  </data>
   <data name="SHELL_SEARCH_NONE_TITLE" xml:space="preserve">
     <value>Ничего не нашлось</value>
   </data>
@@ -1170,5 +1164,11 @@
   </data>
   <data name="SHELL_GRACE_OWN_SUM" xml:space="preserve">
     <value>Пополнить на свою сумму</value>
+  </data>
+  <data name="SHELL_SEARCH_MORE" xml:space="preserve">
+    <value>Ещё {0} символ|Ещё {0} символа|Ещё {0} символов</value>
+  </data>
+  <data name="SHELL_SEARCH_MORE_TAIL" xml:space="preserve">
+    <value>и начнём искать</value>
   </data>
 </root>

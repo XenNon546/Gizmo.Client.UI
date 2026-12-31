@@ -720,12 +720,6 @@
   <data name="SHELL_SEARCH_BEST" xml:space="preserve">
     <value>ən yaxşı uyğunluq</value>
   </data>
-  <data name="SHELL_SEARCH_START_TITLE" xml:space="preserve">
-    <value>Adı yazmağa başlayın</value>
-  </data>
-  <data name="SHELL_SEARCH_START_TEXT" xml:space="preserve">
-    <value>Klubun oyunları, proqramları və malları</value>
-  </data>
   <data name="SHELL_SEARCH_NONE_TITLE" xml:space="preserve">
     <value>Heç nə tapılmadı</value>
   </data>
@@ -1073,5 +1067,11 @@
   </data>
   <data name="SHELL_GRACE_OWN_SUM" xml:space="preserve">
     <value>Öz məbləğinizlə artırın</value>
+  </data>
+  <data name="SHELL_SEARCH_MORE" xml:space="preserve">
+    <value>Daha {0} simvol</value>
+  </data>
+  <data name="SHELL_SEARCH_MORE_TAIL" xml:space="preserve">
+    <value>və axtarış başlayacaq</value>
   </data>
 </root>

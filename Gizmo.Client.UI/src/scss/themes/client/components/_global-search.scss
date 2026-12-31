@@ -328,6 +328,10 @@
 
 .giz-top-bar .giz-global-search .giz-global-search-dropdown:has(.giz-search-board--single) { width: 46rem; }
 
+.giz-top-bar .giz-global-search .giz-global-search-dropdown:has(.giz-search-hint) { width: auto; }
+
+.giz-top-bar .giz-global-search .giz-global-search-dropdown:has(.giz-search-hint) .giz-global-search-dropdown__body { padding: 1.6rem 2.2rem; }
+
 .giz-top-bar .giz-global-search .giz-global-search-dropdown__body {
     display: block;
     padding: 2.2rem;

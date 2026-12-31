@@ -27,10 +27,18 @@
                 {
                     <SearchBoard Executables="@ExecutableResults" Products="@ProductResults" Pattern="@ViewState.SearchPattern" />
                 }
+                else if (CharactersLeft > 0)
+                {
+                    <div class="giz-search-hint">
+                        <i class="ph-bold ph-magnifying-glass"></i>
+                        <b>@MoreText</b>
+                        <span>@GrafitLocalization.GetString(GrafitResourceKeys.SHELL_SEARCH_MORE_TAIL)</span>
+                    </div>
+                }
                 else
                 {
                     <div class="giz-global-search-empty">
-                        @if (ViewState.IsLoading)
+                        @if (!IsNothingFound)
                         {
                             <div class="giz-loader">
                                 <Spinner />
@@ -39,9 +47,9 @@
                         else
                         {
                             <div class="giz-empty-state">
-                                <div class="giz-empty-state__icon"><i class="ph-bold @EmptyIcon"></i></div>
-                                <div class="giz-empty-state__title">@EmptyTitle</div>
-                                <div class="giz-empty-state__text">@EmptyText</div>
+                                <div class="giz-empty-state__icon"><i class="ph-bold ph-magnifying-glass"></i></div>
+                                <div class="giz-empty-state__title">@GrafitLocalization.GetString(GrafitResourceKeys.SHELL_SEARCH_NONE_TITLE)</div>
+                                <div class="giz-empty-state__text">@GrafitLocalization.GetString(GrafitResourceKeys.SHELL_SEARCH_NONE_TEXT)</div>
                             </div>
                         }
                     </div>

@@ -1,0 +1,28 @@
+//=============== Search: too few characters ================//
+
+// The search starts at three characters (the vendor's minimum). Until then the dropdown says, in one
+// line, how many more are needed.
+.giz-search-hint {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    white-space: nowrap;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--giz-text-3);
+
+    i {
+        font-size: 1.7rem;
+        color: var(--giz-text-2);
+    }
+
+    b {
+        font-weight: 700;
+        color: var(--giz-text-1);
+    }
+
+    b + span::before {
+        content: '\2014';
+        margin-right: 0.7rem;
+    }
+}

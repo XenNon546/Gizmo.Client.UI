@@ -720,12 +720,6 @@
   <data name="SHELL_SEARCH_BEST" xml:space="preserve">
     <value>bedste match</value>
   </data>
-  <data name="SHELL_SEARCH_START_TITLE" xml:space="preserve">
-    <value>Begynd at skrive et navn</value>
-  </data>
-  <data name="SHELL_SEARCH_START_TEXT" xml:space="preserve">
-    <value>Klubbens spil, programmer og varer</value>
-  </data>
   <data name="SHELL_SEARCH_NONE_TITLE" xml:space="preserve">
     <value>Intet fundet</value>
   </data>
@@ -1073,5 +1067,11 @@
   </data>
   <data name="SHELL_GRACE_OWN_SUM" xml:space="preserve">
     <value>Fyld op med eget beløb</value>
+  </data>
+  <data name="SHELL_SEARCH_MORE" xml:space="preserve">
+    <value>{0} tegn mere</value>
+  </data>
+  <data name="SHELL_SEARCH_MORE_TAIL" xml:space="preserve">
+    <value>så starter søgningen</value>
   </data>
 </root>

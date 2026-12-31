@@ -58,13 +58,13 @@ namespace Gizmo.Client.UI.Shared
 
         protected bool HasResults => ViewState.ExecutableResults?.Any() == true || ViewState.ProductResults?.Any() == true;
 
-        protected bool IsNothingFound => ViewState.EmptyResultTitle == LocalizationService.GetString(nameof(Gizmo.Client.UI.Resources.Properties.Resources.GIZ_GLOBAL_SEARCH_NO_RESULTS_TITLE));
+        protected int CharactersLeft => Math.Max(ClientFeatures.SearchMinimum - (ViewState.SearchPattern?.Length ?? 0), 0);
 
-        protected string EmptyIcon => IsNothingFound ? "ph-magnifying-glass" : "ph-keyboard";
+        protected string MoreText => GrafitLocalization.GetPluralString(GrafitResourceKeys.SHELL_SEARCH_MORE, CharactersLeft);
 
-        protected string EmptyTitle => GrafitLocalization.GetString(IsNothingFound ? GrafitResourceKeys.SHELL_SEARCH_NONE_TITLE : GrafitResourceKeys.SHELL_SEARCH_START_TITLE);
-
-        protected string EmptyText => GrafitLocalization.GetString(IsNothingFound ? GrafitResourceKeys.SHELL_SEARCH_NONE_TEXT : GrafitResourceKeys.SHELL_SEARCH_START_TEXT);
+        protected bool IsNothingFound => !ViewState.IsLoading
+            && CharactersLeft == 0
+            && ViewState.EmptyResultTitle == LocalizationService.GetString(nameof(Gizmo.Client.UI.Resources.Properties.Resources.GIZ_GLOBAL_SEARCH_NO_RESULTS_TITLE));
 
         #endregion
 

@@ -720,12 +720,6 @@
   <data name="SHELL_SEARCH_BEST" xml:space="preserve">
     <value>καλύτερο αποτέλεσμα</value>
   </data>
-  <data name="SHELL_SEARCH_START_TITLE" xml:space="preserve">
-    <value>Αρχίστε να πληκτρολογείτε ένα όνομα</value>
-  </data>
-  <data name="SHELL_SEARCH_START_TEXT" xml:space="preserve">
-    <value>Παιχνίδια, εφαρμογές και προϊόντα του club</value>
-  </data>
   <data name="SHELL_SEARCH_NONE_TITLE" xml:space="preserve">
     <value>Δεν βρέθηκε τίποτα</value>
   </data>
@@ -1073,5 +1067,11 @@
   </data>
   <data name="SHELL_GRACE_OWN_SUM" xml:space="preserve">
     <value>Αναπλήρωση με δικό σας ποσό</value>
+  </data>
+  <data name="SHELL_SEARCH_MORE" xml:space="preserve">
+    <value>Ακόμη {0} χαρακτήρας|Ακόμη {0} χαρακτήρες</value>
+  </data>
+  <data name="SHELL_SEARCH_MORE_TAIL" xml:space="preserve">
+    <value>και ξεκινά η αναζήτηση</value>
   </data>
 </root>
